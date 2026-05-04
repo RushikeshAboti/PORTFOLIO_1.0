@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rushikesh P. Aboti | EnTC Engineering Portfolio</title>
+    <meta name="description" content="Personal portfolio of Rushikesh P. Aboti, an Electronics & Telecommunications Engineering student specializing in PCB design and development.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- SCROLL PROGRESS -->
+    <div id="scroll-progress"></div>
+
+    <!-- BACK TO TOP -->
+    <div id="back-to-top" aria-label="Back to top" role="button">
+        <i class="fas fa-chevron-up"></i>
+        <span class="sr-only">Back to top</span>
+    </div>
+
+    <!-- THEME SELECTION PANEL -->
+    <div id="theme-panel">
+        <div class="theme-btn active" data-theme="dark" data-theme-name="System Dark" style="background: #0a0a0f;" role="button" aria-label="Dark Theme"></div>
+        <div class="theme-btn" data-theme="theme-ocean" data-theme-name="Ocean Blue" style="background: #7c3aed;" role="button" aria-label="Ocean Blue Theme"></div>
+        <div class="theme-btn" data-theme="theme-sunset" data-theme-name="Sunset Orange" style="background: #ff6b35;" role="button" aria-label="Sunset Orange Theme"></div>
+        <div class="theme-btn" data-theme="theme-forest" data-theme-name="Forest Green" style="background: #22c55e;" role="button" aria-label="Forest Green Theme"></div>
+        <div class="theme-btn" data-theme="theme-rose" data-theme-name="Rose Pink" style="background: #f43f8e;" role="button" aria-label="Rose Pink Theme"></div>
+        <div class="theme-btn" data-theme="theme-cyber" data-theme-name="Cyber Neon" style="background: #f0db4f;" role="button" aria-label="Cyber Neon Theme"></div>
+        <div class="theme-btn" data-theme="theme-midnight" data-theme-name="Midnight Gold" style="background: #c5a059;" role="button" aria-label="Midnight Gold Theme"></div>
+        <div class="theme-btn" data-theme="theme-lavender" data-theme-name="Soft Lavender" style="background: #9d70ff;" role="button" aria-label="Soft Lavender Theme"></div>
+    </div>
+
+    <!-- 1. NAVBAR -->
+    <nav>
+        <a href="#" class="logo">
+            <svg width="40" height="40" viewBox="0 0 100 100">
+                <circle cx="20" cy="20" r="5" fill="var(--accent-color)" />
+                <circle cx="80" cy="20" r="5" fill="var(--accent-color)" />
+                <circle cx="20" cy="80" r="5" fill="var(--accent-color)" />
+                <circle cx="80" cy="80" r="5" fill="var(--accent-color)" />
+                <path d="M20 20 L80 20 L80 80 L20 80 Z" fill="none" stroke="var(--accent-color)" stroke-width="2" />
+                <path d="M50 20 L50 80 M20 50 L80 50" stroke="var(--accent-color)" stroke-width="2" opacity="0.5" />
+                <text x="35" y="65" font-family="Poppins" font-size="30" fill="var(--accent-color)" font-weight="700">RA</text>
+            </svg>
+            <div class="logo-controls">
+                <span id="logo-r" class="control-trigger" title="Change Theme">R</span>
+                <span class="logo-dot">·</span>
+                <span id="logo-a" class="control-trigger" title="Toggle Performance Mode">A</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#hero" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- 2. HERO -->
+    <section id="hero">
+        <canvas id="particles-canvas"></canvas>
+        <canvas id="circuit-canvas"></canvas>
+        <div class="container">
+            <div class="hero-content reveal-scale reveal">
+                <div class="hero-left">
+                    <div class="hero-img-wrapper">
+                        <img src="rushi.jpeg" alt="Rushikesh Aboti" id="hero-photo" />
+                    </div>
+                </div>
+                
+                <div class="hero-right">
+                    <p class="hero-label">Hi, I'm</p>
+                    <h1>Rushikesh P. Aboti</h1>
+                    <p class="typed-wrapper"><span id="typed-text"></span></p>
+                    <p class="hero-tagline">EnTC Student @ Pune | PCB Designer | Developer</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-neon">View My Work</a>
+                        <a id="download-cv" href="CV_Resume.pdf" download="Rushikesh_Aboti_CV.pdf" class="btn btn-neon">Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Circuit Decorations -->
+        <div class="circuit-decoration left"></div>
+        <div class="circuit-decoration right"></div>
+        
+        <div class="scroll-down">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">About Me</h2>
+            <div class="about-container">
+                <div class="glass-card circuit-border reveal-slide-left reveal">
+                    <div class="circuit-node node-tl"></div>
+                    <div class="circuit-node node-tr"></div>
+                    <div class="circuit-node node-bl"></div>
+                    <div class="circuit-node node-br"></div>
+                    <p>I am a highly motivated Electronics & Telecommunications Engineering student with a passion for designing sophisticated hardware and automated software solutions. My expertise lies in PCB routing, embedded system programming, and creating IoT-driven projects that solve real-world challenges.</p>
+                    <p>Based in Pune, Maharashtra, I am currently exploring the depths of EnTC at MIT Academy of Engineering, Alandi.</p>
+                </div>
+                
+                <div class="stats-grid reveal-slide-right reveal">
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="3">0</span>
+                        <p>Major Projects</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="7">0</span>
+                        <p>Certifications</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="7.6">0</span>
+                        <p>Current SGPA</p>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <span class="stat-number" data-target="89">0</span>
+                        <p>NASSCOM Score %</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section id="goals">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">Mission & Vision</h2>
+            <div class="goals-container">
+                <div class="glass-card circuit-border reveal reveal-fade" style="text-align: center;">
+                    <div class="circuit-node node-tl"></div>
+                    <div class="circuit-node node-tr"></div>
+                    <div class="circuit-node node-bl"></div>
+                    <div class="circuit-node node-br"></div>
+                    <p style="font-size: 1.4rem; font-weight: 600; line-height: 1.6; color: var(--accent-color);">
+                        "To become a successful EnTC engineer and achieve excellence in the electronics field."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">Technical Stack</h2>
+            <div class="skills-grid reveal-fade reveal">
+                <div class="technical-stack glass-card circuit-border">
+                    <div class="circuit-node node-tl"></div>
+                    <div class="circuit-node node-br"></div>
+                    <div class="progress-container">
+                        <div class="skill-header"><span>PCB Design</span><span>90%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="skill-header"><span>C Programming</span><span>85%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="skill-header"><span>Python</span><span>80%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="skill-header"><span>HTML/CSS</span><span>75%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="75"></div></div>
+                    </div>
+                    <div class="progress-container">
+                        <div class="skill-header"><span>Embedded C++</span><span>70%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
+                    </div>
+                </div>
+                <div class="soft-skills-grid">
+                    <div class="glass-card" style="text-align: center;">
+                        <h3>Creative Competencies</h3>
+                        <div class="pills-container">
+                            <span class="pill">Photography</span>
+                            <span class="pill">Team Management</span>
+                            <span class="pill">Creative Designing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CURRENTLY LEARNING -->
+    <section id="learning">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">Currently Exploring 🔭</h2>
+            <div class="learning-grid reveal-scale reveal">
+                <span class="learning-badge"><div class="led-dot"></div>JavaScript</span>
+                <span class="learning-badge"><div class="led-dot"></div>IoT Systems</span>
+                <span class="learning-badge"><div class="led-dot"></div>AI & ML Basics</span>
+                <span class="learning-badge"><div class="led-dot"></div>Advanced Python</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PROJECTS -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">System Implementations</h2>
+            <div class="project-grid stagger-reveal">
+                <!-- Card 1 -->
+                <div class="glass-card project-card circuit-border">
+                    <div class="circuit-node node-tr"></div>
+                    <div class="project-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>PCB Rain Alarm System</h3>
+                    <p>Designed and routed a precision PCB that detects precipitation levels and triggers a multi-stage alert system.</p>
+                    <div class="project-tags">
+                        <span class="badge">PCB</span>
+                        <span class="badge">Electronics</span>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card project-card circuit-border">
+                    <div class="circuit-node node-tr"></div>
+                    <div class="project-icon"><i class="fas fa-traffic-light"></i></div>
+                    <h3>Traffic Control Light Stick</h3>
+                    <p>An embedded hardware solution for manual traffic override, using high-visibility LED arrays and microcontroller logic.</p>
+                    <div class="project-tags">
+                        <span class="badge">Embedded</span>
+                        <span class="badge">Hardware</span>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-card project-card circuit-border">
+                    <div class="circuit-node node-tr"></div>
+                    <div class="project-icon"><i class="fas fa-snowflake"></i></div>
+                    <h3>Solar Vaccine Box</h3>
+                    <p>A portable IoT cooling box powered by solar energy, designed to maintain critical temperatures for vaccine storage.</p>
+                    <div class="project-tags">
+                        <span class="badge">IoT</span>
+                        <span class="badge">Solar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CERTIFICATES -->
+    <section id="certificates">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade"><span class="stat-number" data-target="7">0</span> Certifications Earned</h2>
+            <div class="cert-grid stagger-reveal">
+                <div class="glass-card cert-card">
+                    <img src="certificates/nasscom_digital101_gold.jpg" alt="NASSCOM Gold">
+                    <h4>NASSCOM Digital 101</h4>
+                    <p>GOLD Badge (89%) · NASSCOM</p>
+                </div>
+                <div class="glass-card cert-card">
+                    <img src="certificates/cisco_python_essentials_1.jpg" alt="Cisco Python I">
+                    <h4>Python Essentials 1</h4>
+                    <p>Cisco Networking Academy</p>
+                </div>
+                <div class="glass-card cert-card">
+                    <img src="certificates/cisco_python_essentials_2.jpg" alt="Cisco Python II">
+                    <h4>Python Essentials 2</h4>
+                    <p>Cisco Networking Academy</p>
+                </div>
+                <div class="glass-card cert-card">
+                    <img src="certificates/anthropic_claude_101.jpg" alt="Anthropic Claude 101">
+                    <h4>Anthropic Claude 101</h4>
+                    <p>Anthropic Academy</p>
+                </div>
+                <div class="glass-card cert-card">
+                    <img src="certificates/anthropic_ai_fluency_nonprofits.jpg" alt="AI Fluency Nonprofits">
+                    <h4>AI Fluency: Nonprofits</h4>
+                    <p>Anthropic Academy</p>
+                </div>
+                <div class="glass-card cert-card">
+                    <img src="certificates/anthropic_ai_fluency_framework_foundations.jpg" alt="AI Frameworks">
+                    <h4>AI Frameworks & Foundations</h4>
+                    <p>Anthropic Academy</p>
+                </div>
+                <div class="glass-card cert-card">
+                    <img src="certificates/anthropic_ai_fluency_for_students.jpg" alt="AI Fluency Students">
+                    <h4>AI Fluency for Students</h4>
+                    <p>Anthropic Academy</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Lightbox -->
+        <div id="lightbox">
+            <div class="close-btn"><i class="fas fa-times"></i></div>
+            <div class="lightbox-nav">
+                <div class="prev-btn"><i class="fas fa-chevron-left"></i></div>
+                <div class="next-btn"><i class="fas fa-chevron-right"></i></div>
+            </div>
+            <img id="lightbox-img" src="" alt="Certificate View">
+            <h3 id="lightbox-title"></h3>
+        </div>
+    </section>
+
+    <!-- 8. EDUCATION -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">Academic Timeline</h2>
+            <div class="timeline stagger-reveal">
+                <!-- Entry 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card">
+                        <h3>Engineering 1st Year</h3>
+                        <p class="timeline-date">2025 - 2026 | EnTC Specialization</p>
+                        <p class="timeline-result">7.6 SGPA (Sem 2 Appearing)</p>
+                        <p class="timeline-location">MIT Academy of Engineering, Pune</p>
+                    </div>
+                </div>
+                <!-- Entry 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card">
+                        <h3>HSC Education</h3>
+                        <p class="timeline-date">2024 - 2025 | Science Stream</p>
+                        <p class="timeline-result">Score: 61.83%</p>
+                    </div>
+                </div>
+                <!-- Entry 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="glass-card">
+                        <h3>SSC Education</h3>
+                        <p class="timeline-date">2023 - 2024</p>
+                        <p class="timeline-result">Score: 82%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. HOBBIES -->
+    <section id="hobbies">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">Beyond the Circuit Board 📷</h2>
+            <div class="glass-card circuit-border hobby-card reveal-scale reveal">
+                <div class="hobby-icon">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--accent-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                        <circle cx="12" cy="13" r="4" />
+                    </svg>
+                </div>
+                <h3>Photography</h3>
+                <p>Capturing moments through the lens — my creative escape. Photography allows me to find the perfect balance between focus, light, and composition, much like engineering.</p>
+                <div class="insta-cta-wrapper">
+                    <p class="cta-note">Follow my photography journey</p>
+                    <a href="https://www.instagram.com/captureperfect_0705?igsh=dzJkano4YndpeDh1" 
+                       target="_blank" 
+                       class="btn btn-neon insta-btn">
+                       <i class="fab fa-instagram"></i> View My Photography
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title reveal reveal-fade">Connect Terminal</h2>
+            <div class="glass-card contact-card circuit-border reveal-fade reveal">
+                <div class="circuit-node node-tl"></div>
+                <div class="circuit-node node-tr"></div>
+                <div class="circuit-node node-bl"></div>
+                <div class="circuit-node node-br"></div>
+                
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                        <small class="error-msg"></small>
+                    </div>
+
+                    <button type="submit" class="btn btn-neon btn-send">
+                        <span class="btn-text">Send Message</span>
+                        <span class="spinner"></span>
+                    </button>
+                    <p class="form-note">I typically respond within 24 hours</p>
+                    <div id="form-success" class="form-success-msg">Your message is ready to send 🚀</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>Designed & Built by Rushikesh P. Aboti &copy; 2026</p>
+                <p class="footer-subtitle">EnTC Engineering Student | MITAOE Alandi</p>
+                <div class="social-icons">
+                    <a href="https://github.com/RushikeshAboti/" target="_blank" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/rushikesh-aboti" target="_blank" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://instagram.com/rushiaboti_29" target="_blank" aria-label="Instagram Profile"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="system-status">[ SYSTEM STATUS: ONLINE ]</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="particles.js"></script>
+    <script src="circuit.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
