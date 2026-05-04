@@ -695,9 +695,18 @@ body:not(.dark) .glass-card::after {
     transition: var(--transition);
 }
 
+.soft-skills-grid .glass-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2.5rem;
+}
+
 .pill:hover {
     border-color: var(--accent-color);
     box-shadow: 0 0 10px var(--accent-glow);
+    transform: translateY(-2px);
 }
 
 /* --- Project Enhancements --- */
@@ -1435,8 +1444,16 @@ section {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3rem;
+    align-items: stretch;
+}
+
+@media (max-width: 992px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
 }
 
 .project-grid {
