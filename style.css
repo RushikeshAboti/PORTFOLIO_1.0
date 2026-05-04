@@ -699,7 +699,7 @@ body:not(.dark) .glass-card::after {
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start; /* Align top-left */
     padding: 2.5rem;
 }
 
@@ -1456,7 +1456,7 @@ section {
     margin-bottom: 2rem;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start; /* Default to left */
     gap: 12px;
     color: var(--text-color);
     position: relative;
@@ -1467,8 +1467,7 @@ section {
     content: '';
     position: absolute;
     bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 0; /* Default to left */
     width: 40px;
     height: 3px;
     background: var(--accent-color);
@@ -1476,13 +1475,14 @@ section {
     box-shadow: 0 0 10px var(--accent-glow);
 }
 
-.technical-stack .skill-group-title {
-    justify-content: flex-start;
-}
+/* Removed technical-stack specific overrides since it's the new default */
 
-.technical-stack .skill-group-title::after {
-    left: 0;
-    transform: none;
+.pills-container {
+    display: flex;
+    justify-content: flex-start; /* Left align pills */
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 1rem;
 }
 
 @media (max-width: 992px) {
@@ -1491,13 +1491,22 @@ section {
         gap: 2rem;
     }
     
-    .technical-stack .skill-group-title {
+    .skill-group-title {
         justify-content: center;
     }
     
-    .technical-stack .skill-group-title::after {
+    .skill-group-title::after {
         left: 50%;
         transform: translateX(-50%);
+    }
+
+    .pills-container {
+        justify-content: center;
+    }
+
+    .soft-skills-grid .glass-card {
+        text-align: center;
+        justify-content: center;
     }
 }
 
