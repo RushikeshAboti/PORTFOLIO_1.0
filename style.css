@@ -1447,12 +1447,57 @@ section {
     grid-template-columns: 1.2fr 1fr;
     gap: 3rem;
     align-items: stretch;
+    margin-top: 2rem;
+}
+
+.skill-group-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--text-color);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.skill-group-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background: var(--accent-color);
+    border-radius: 2px;
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+.technical-stack .skill-group-title {
+    justify-content: flex-start;
+}
+
+.technical-stack .skill-group-title::after {
+    left: 0;
+    transform: none;
 }
 
 @media (max-width: 992px) {
     .skills-grid {
         grid-template-columns: 1fr;
         gap: 2rem;
+    }
+    
+    .technical-stack .skill-group-title {
+        justify-content: center;
+    }
+    
+    .technical-stack .skill-group-title::after {
+        left: 50%;
+        transform: translateX(-50%);
     }
 }
 
